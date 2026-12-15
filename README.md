@@ -1,4 +1,4 @@
-# claude-workflow
+# claude
 
 My Claude Code setup: global instructions, skills, and agents, version-controlled.
 `~/.claude` itself is never committed (it holds history and session data); `install.sh` symlinks this repo into it.
